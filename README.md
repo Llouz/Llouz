@@ -11,7 +11,7 @@
 
 ## 👋 About Me
 
-I'm Adam, a final-year software engineering student at the National Engineering School of Sfax (ENIS), Tunisia. I enjoy building useful applications and exploring how AI and DevOps can improve the way software is developed and delivered.
+I'm Adam, a final-year software engineering student at the National Engineering School of Sfax (ENIS) in Tunisia. I enjoy building useful applications and exploring how AI and DevOps can improve the way software is developed and delivered.
 
 - 🎓 Software engineering student at ENIS
 - 💻 Experience building full-stack applications with Next.js, FastAPI, Spring Boot, Angular and React

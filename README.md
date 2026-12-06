@@ -61,3 +61,12 @@ I'm always interested in discussing software engineering, AI, cloud and new oppo
 
 **LinkedIn:** [adam-ellouz](https://www.linkedin.com/in/adam-ellouz/)  
 **Email:** [adam.ellouz@enis.tn](mailto:adam.ellouz@enis.tn)
+
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Llouz&theme=dark&hide_border=true&background=082C2B&ring=14B89A&fire=FF6D2E&currStreakLabel=14B89A" alt="Adam’s GitHub contribution streak" />
+</p>

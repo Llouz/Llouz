@@ -17,7 +17,6 @@ I'm Adam, a final-year software engineering student at the National Engineering 
 - 💻 Experience building full-stack applications with Next.js, FastAPI, Spring Boot, Angular and React
 - 🤖 Interested in AI agents, software testing and intelligent applications
 - ☁️ Exploring cloud infrastructure, CI/CD and automation
-- 🎯 Looking for a 2027 final-year internship (PFE)
 
 ## 🛠️ Technologies & Tools
 
